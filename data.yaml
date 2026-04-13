@@ -1,0 +1,12 @@
+train: data/images/train
+val: data/images/val
+
+nc: 3
+names: ['R411', 'R412', 'R415']
+
+roboflow:
+  workspace: qun-vkdmf
+  project: qun-vkdmf
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/qun-vkdmf/qun-vkdmf/dataset
